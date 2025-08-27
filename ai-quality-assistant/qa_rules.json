@@ -1,0 +1,8 @@
+{
+  "required_fields": [
+    "Serial Number",
+    "Date",
+    "Reference"
+  ],
+  "notes": "Agrega o cambia las palabras clave que debe contener el documento."
+}
